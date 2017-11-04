@@ -114,3 +114,4 @@ $RECYCLE.BIN/
 *.lnk
 
 # End of https://www.gitignore.io/api/node,grunt,sass,osx,windows
+config.bat
